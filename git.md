@@ -72,10 +72,13 @@ git branch -M main
 git remote add origin https://github.com/alvinmcchan/tongsheng.git
 git push -u origin main
 
+## push to origin main
 …or push an existing repository from the command line
 git remote add origin https://github.com/alvinmcchan/telegram-bot.git
 git branch -M main
 git push -u origin main
+
+git push origin main
 
 --------------------------------------------------------
 
@@ -156,4 +159,7 @@ vi (Esc)
 :q!
 :wq
 
-
+## 清除所有大檔案
+pip install git-filter-repo
+git filter-repo --force --path-glob '*.mp4' --invert-paths
+git filter-repo --force --path-glob '*.rar' --invert-paths
