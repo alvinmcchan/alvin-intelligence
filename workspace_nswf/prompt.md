@@ -6,3 +6,15 @@
 Beat 1 (0-2.0s): 女孩右手握著男人的陰莖, 女孩右手有節奏的上下擺動. 女孩看著鏡頭露出害羞表情. 張開嘴.女孩用嘴含住男人陰莖.
 Beat 3 (2-4.0s): 女孩有規律的左右擺動頭部讓陰莖進出口腔.男人的陰莖沾上一些口水, 口水向下滴落.
 Beat 5 (4-5.0s): 閉眼女孩有規律的左右擺動頭部讓陰莖進出口腔.男人的陰莖沾上許多白色黏液, 女孩眼睛看著下方.白色黏液向下滴落.女孩閉著眼睛有規律的左右擺動頭部讓陰莖進出口腔.
+少女口交男性陽具
+Teen blowjob male penis
+
+少女企起身脫去泳衣
+The girl stood up and took off her swimsuit
+4.43 - 5.11 5s
+
+撫摸自己的乳房
+Touching your breasts
+
+用左手按摩左邊的乳房
+Massage your left breast with your left hand
